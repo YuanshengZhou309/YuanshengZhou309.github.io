@@ -1,24 +1,18 @@
 ---
-title: "EEG Analysis of Neural Responses to Taste Stimuli"
+title: "Brain responses to taste"
 permalink: /research/taste-eeg/
-order: 5
+order: 6
 period: "Oct 2022 – Jun 2023"
-context: "Bachelor's research · Biomedical Engineering Laboratory"
-excerpt: "Scalp EEG analysis of five basic tastes and a tasteless control, contributing to a journal article in Biomedical Signal Processing and Control."
+context: "Undergraduate research · Zhejiang Normal University"
+excerpt: "I analyzed scalp EEG recordings to find when and where brain activity differed between five basic tastes and a tasteless control."
 ---
 
-<p class="project-meta">{{ page.period }} · {{ page.context }} · Jinhua, China</p>
+My undergraduate research examined how brain activity changes in the first few seconds after tasting a liquid. The study involved 16 male university students. Each received sweet, sour, salty, bitter and umami stimuli, as well as a tasteless control.
 
-## Background
+## Finding the response in time and frequency
 
-This research examined neural responses to five basic tastes and a tasteless control using scalp electroencephalography (EEG).
+I helped design the study and analyzed scalp electroencephalography (EEG) recordings. I compared spectral power across frequency bands and scalp regions, then examined how the differences evolved after each stimulus began.
 
-## My work and methods
+The clearest differences between taste and control conditions appeared in the alpha bands about **one to three seconds** after onset. We saw pronounced differences over the temporal, occipital and central regions.
 
-I processed and analysed EEG responses using feature selection and spectral and temporal comparisons across brain regions. I contributed to the study's conceptualization and formal analysis.
-
-## Outcome
-
-The results were published in *Biomedical Signal Processing and Control* in 2026. See the [publication and DOI]({{ '/publications/taste-eeg/' | relative_url }}) for the citation.
-
-[All research and projects]({{ '/research/' | relative_url }})
+[Read the publication summary and citation]({{ '/publications/taste-eeg/' | relative_url }})

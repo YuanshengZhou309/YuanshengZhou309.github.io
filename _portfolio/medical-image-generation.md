@@ -1,24 +1,20 @@
 ---
-title: "Medical Image Generation with Diffusion Models"
+title: "Skin lesion image synthesis"
 permalink: /research/medical-image-generation/
-order: 2
-period: "Feb 2025 – May 2025"
+order: 4
+period: "Feb – May 2025"
 context: "DTU Compute"
-excerpt: "Stable Diffusion 2.1 fine-tuning with LoRA to generate dermatological lesions and study transitions between melanoma and nevus images."
+excerpt: "I fine-tuned Stable Diffusion on 6,000 images and used a classifier to measure how synthetic lesions changed as I varied the text embeddings."
 ---
 
-<p class="project-meta">{{ page.period }} · {{ page.context }} · Kongens Lyngby, Denmark</p>
+How much of a source image can a generative model preserve while changing the visual features associated with a skin lesion? In this group project we used 3,000 images of melanoma and 3,000 images of nevi from ISIC 2019.
 
-## Background
+## Generating intermediate images
 
-This project explored synthetic dermatological image generation and transitions between benign and malignant lesion classes.
+I fine-tuned Stable Diffusion 2.1 using low-rank adaptation (LoRA). I then interpolated between the text embeddings for the two classes, generating a series of images from the same starting point.
 
-## My work and methods
+## Evaluating the changes
 
-I fine-tuned Stable Diffusion 2.1 with low-rank adaptation (LoRA) on melanoma and nevus images from ISIC 2019. I used text-embedding interpolation to study transitions between the two classes and a ResNet18 classifier to evaluate class consistency.
+I used a ResNet-18 classifier to track how its predicted class probabilities shifted across each series. We also tested how much fine-tuning on an individual source image helped preserve its details. The best number of fine-tuning steps varied across images.
 
-## Outcome
-
-The project produced synthetic dermatological lesions and an evaluation of class consistency using the classifier, alongside exploration of class transitions through text-embedding interpolation.
-
-[All research and projects]({{ '/research/' | relative_url }})
+The series illustrates how the model represents visual differences between classes. It cannot establish how an individual lesion would develop over time.

@@ -1,24 +1,22 @@
 ---
-title: "Action Classification and Joint-Angle Estimation from EMG"
+title: "Hand movement estimation from EMG"
 permalink: /research/emg-movement-estimation/
-order: 4
-period: "Nov 2024 – Dec 2024"
-context: "Machine learning project"
-excerpt: "Feature extraction and machine learning on NinaPro EMG signals for hand-action classification and joint-angle regression."
+order: 5
+period: "Nov – Dec 2024"
+context: "EPFL · Microengineering exchange"
+excerpt: "I tested how well a gesture classifier trained on muscle activity worked for a new person and estimated five joint angles from a separate set of recordings."
 ---
 
-<p class="project-meta">{{ page.period }} · {{ page.context }} · Kongens Lyngby, Denmark</p>
+A gesture classifier can learn patterns specific to the person wearing the sensors. During my exchange at EPFL, I worked on two ways to infer hand movement from surface electromyography (EMG).
 
-## Background
+## Recognizing gestures across people
 
-Estimating movement intention from muscle activity has applications in assistive robotics. This project considered both hand-action classification and joint-angle estimation from electromyography (EMG).
+I extracted seven types of features from NinaPro Database 1, including signal power, waveform length and changes in slope. Our gradient boosting classifier reached 83.33% test accuracy in a single-participant experiment.
 
-## My work and methods
+We then trained on 26 participants and tested on the remaining person, repeating this for all 27 participants. Mean accuracy was **32.65%** on unseen participants. This gap showed how much the evaluation depended on who wore the sensors. Differences in electrode placement and individual movement patterns could both contribute.
 
-I processed NinaPro EMG signals, extracted features, and developed machine-learning models for classification and regression. The work applied time-series and biomedical-signal processing to movement-intention estimation.
+## Estimating joint angles
 
-## Outcome
+For a separate task, I used three recordings from one participant in NinaPro Database 8. I extracted features from sliding windows and trained a regression model for each of five hand joint angles. This let us examine how the predicted movements tracked the recorded angles over time.
 
-The project developed models for the two tasks: recognising hand actions and estimating joint angles from EMG features.
-
-[All research and projects]({{ '/research/' | relative_url }})
+[Explore the project notebooks on GitHub](https://github.com/YuanshengZhou309/NSSP_Project2)

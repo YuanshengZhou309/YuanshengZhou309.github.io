@@ -1,24 +1,24 @@
 ---
-title: "GMP-Oriented Pharmaceutical Automation"
+title: "Automated cartridge inspection"
 permalink: /research/pharmaceutical-automation/
-order: 3
+order: 2
 period: "Jan 2025"
-context: "NNE and DTU project"
-excerpt: "Integration of a UR3e robot and two SICK 3D cameras for automated visual inspection and sorting of pharmaceutical cartridges."
+context: "DTU project with NNE"
+featured: true
+diagram: "/assets/inspection.svg"
+diagram_alt: "Inspection schematic showing a camera checking a cartridge held by a robot gripper."
+summary: "I programmed a Siemens PLC to coordinate camera checks and robotic sorting. Our prototype sorted over 95% of cartridges correctly in system tests."
+excerpt: "I programmed the controller that combined camera checks for scratches, bubbles and fill level into a sorting decision for a UR3e robot."
 ---
 
-<p class="project-meta">{{ page.period }} · {{ page.context }} · Virum, Denmark</p>
+In a DTU course with NNE, our team built a prototype to inspect pharmaceutical cartridges. One SICK camera located cartridges in a tray so a UR3e robot could pick them up. A second camera checked each cartridge for scratches, bubbles and the correct fill level.
 
-## Background
+## Coordinating the camera and robot
 
-This project addressed automated visual inspection and sorting of pharmaceutical cartridges in a GMP-oriented setting.
+A defect could be hidden on the far side of the cartridge. I programmed a Siemens programmable logic controller (PLC) in TIA Portal to trigger the inspection camera before and after the robot rotated the cartridge. The PLC combined the results from both views and told the robot which tray to use.
 
-## My work and methods
+I also helped configure the warning and stop zones of a SICK nanoScan3 safety laser scanner around the work area.
 
-I integrated a UR3e robot with two SICK 3D cameras. My work included robot control, safety configuration, HMI functionality, testing, and documentation in Siemens TIA Portal.
+## System tests
 
-## Outcome
-
-The project brought robot control and 3D vision together for cartridge inspection and sorting, with the associated HMI, testing, and documentation.
-
-[All research and projects]({{ '/research/' | relative_url }})
+Our prototype correctly sorted **over 95% of cartridges** in the team’s system tests. Changes in lighting sometimes affected defect detection. Our report identified more consistent lighting as a priority before moving beyond the lab.
