@@ -4,17 +4,15 @@ title: "Research & Projects"
 permalink: /research/
 redirect_from:
   - /portfolio/
-excerpt: "Research and projects in acoustic and biomedical sensing, machine learning, and robotics and automation."
+excerpt: "Six projects in acoustic sensing, machine learning, robotics and biomedical signal processing at DTU, EPFL and Zhejiang Normal University."
 ---
-
-<p>My projects connect signal analysis and machine learning with practical sensing and automation tasks.</p>
-
 {% assign projects = site.portfolio | sort: 'order' %}
+<div class="catalog">
 {% for project in projects %}
-<section class="project-summary" aria-labelledby="project-{{ project.slug }}">
-  <h2 id="project-{{ project.slug }}"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
-  <p class="project-meta">{{ project.period }} · {{ project.context }}</p>
-  <p>{{ project.excerpt }}</p>
-  <a class="project-details" href="{{ project.url | relative_url }}" aria-label="Read about {{ project.title | escape }}">Project details <span aria-hidden="true">&rarr;</span></a>
-</section>
+  <article>
+    <p class="meta">{{ project.context | escape }} <span>·</span> {{ project.period }}</p>
+    <h2><a href="{{ project.url | relative_url }}">{{ project.title | escape }} <span aria-hidden="true">→</span></a></h2>
+    <p>{{ project.excerpt }}</p>
+  </article>
 {% endfor %}
+</div>

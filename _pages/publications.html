@@ -2,13 +2,20 @@
 layout: single
 title: "Publications"
 permalink: /publications/
+excerpt: "Peer-reviewed research by Yuansheng Zhou on EEG responses to taste, with the journal article, study summary and BibTeX citation."
 ---
-
-<h2>Journal Articles</h2>
-{% for publication in site.publications %}
-<div class="publication-entry">
-  {% include publication-citation.html publication=publication %}
-  <p><strong>Contribution:</strong> conceptualization and formal analysis.</p>
-  <p><a href="{{ publication.url | relative_url }}">Study details</a></p>
-</div>
+{% assign papers = site.publications | sort: 'year' | reverse %}
+{% for paper in papers %}
+<article class="publication">
+  <p class="kicker">{{ paper.venue }} · {{ paper.year }}</p>
+  <h2><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h2>
+  <p>{{ paper.authors }}</p>
+  <p>{{ paper.excerpt }}</p>
+  <p><strong>My contribution</strong> · {{ paper.contribution }}</p>
+  <div class="actions">
+    <a class="primary" href="{{ paper.doi }}">Journal article <span aria-hidden="true">↗</span></a>
+    <a href="{{ paper.url | relative_url }}">Study details</a>
+    <a href="{{ paper.bib | relative_url }}" download>Download BibTeX</a>
+  </div>
+</article>
 {% endfor %}

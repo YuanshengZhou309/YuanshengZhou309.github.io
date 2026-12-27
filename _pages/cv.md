@@ -1,41 +1,34 @@
 ---
-title: "CV"
+title: "Curriculum vitae"
 permalink: /cv/
+excerpt: "Yuansheng Zhou’s education, research, engineering projects, technical skills, publications and awards. One-page CV available as a PDF."
 redirect_from:
   - /resume
 ---
 
-<a class="btn btn--primary" href="{{ '/files/yuansheng-zhou-cv.tex' | relative_url }}" download>Download CV (LaTeX source)</a>
-
-The CV is available as LaTeX source. A PDF version is not yet available.
-
-## Profile
-
-MSc graduate in Autonomous Systems from DTU, with project experience in machine learning, signal processing, intelligent sensing, and robotics and automation. My work spans acoustic and biomedical signal analysis, generative models, and robot and vision integration.
+<p class="cv-line"><strong>Yuansheng Zhou</strong> · {{ site.author.location }} · <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+<div class="actions">
+  <a class="primary" href="{{ '/files/yuansheng-zhou-cv.pdf' | relative_url }}" download>Download CV <span>PDF · 1 page</span></a>
+  <a href="{{ '/files/yuansheng-zhou-cv.pdf' | relative_url }}">View PDF</a>
+  <a href="{{ '/files/yuansheng-zhou-cv.tex' | relative_url }}" download>Extended CV (LaTeX)</a>
+</div>
 
 ## Education
 
 {% include education.md %}
 
-At DTU, my study areas included artificial intelligence, embedded systems, data analysis, optimization, information technology, and systems engineering. At EPFL, my coursework covered medical image processing and data analysis. My undergraduate average was **88/100**, ranking in the **top three of the cohort**.
+At DTU, I studied linear control, networked embedded systems and robot safety. My exchange at EPFL focused on biomedical signals and medical image processing. I graduated from Zhejiang Normal University with an average of 88/100, placing in the top three of my cohort.
 
-## Research experience
+## Selected research and engineering projects
 
-**[Music-Driven Binaural Ear-Acoustic Authentication]({{ '/research/acoustic-authentication/' | relative_url }})**<br>
-Master's thesis, Technical University of Denmark · Oct 2025 – Mar 2026
-
-Built an acoustic-authentication pipeline using OpenEarable 2.0 recordings from 50 participants, including preprocessing, MFCC extraction, identity recognition, binaural fusion comparisons, and replay-attack evaluation.
-
-**[EEG Analysis of Neural Responses to Taste Stimuli]({{ '/research/taste-eeg/' | relative_url }})**<br>
-Bachelor's research, Biomedical Engineering Laboratory · Oct 2022 – Jun 2023
-
-Processed scalp EEG responses to five basic tastes and a tasteless control, with feature selection and spectral and temporal comparisons across brain regions. Contributed to conceptualization and formal analysis of the published study.
-
-## Selected technical projects
-
-- **[Medical Image Generation with Diffusion Models]({{ '/research/medical-image-generation/' | relative_url }})** · DTU Compute · Feb 2025 – May 2025. Fine-tuned Stable Diffusion 2.1 with LoRA on ISIC 2019 melanoma and nevus images; studied text-embedding interpolation and evaluated class consistency with ResNet18.
-- **[GMP-Oriented Pharmaceutical Automation]({{ '/research/pharmaceutical-automation/' | relative_url }})** · NNE and DTU · Jan 2025. Integrated a UR3e robot and two SICK 3D cameras for cartridge inspection and sorting; implemented control, safety configuration, HMI functionality, testing, and documentation in Siemens TIA Portal.
-- **[Action Classification and Joint-Angle Estimation from EMG]({{ '/research/emg-movement-estimation/' | relative_url }})** · Machine learning project · Nov 2024 – Dec 2024. Processed NinaPro signals and developed classification and regression models for movement-intention estimation.
+{% assign projects = site.portfolio | sort: 'order' %}
+{% for project in projects %}
+<div class="cv-entry">
+  <h3><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
+  <p class="meta">{{ project.context | escape }} <span>·</span> {{ project.period }}</p>
+  <p>{{ project.summary | default: project.excerpt }}</p>
+</div>
+{% endfor %}
 
 ## Publication
 
@@ -43,22 +36,19 @@ Processed scalp EEG responses to five basic tastes and a tasteless control, with
 {% include publication-citation.html publication=publication %}
 {% endfor %}
 
-**Contribution:** conceptualization and formal analysis.
-
 ## Technical skills
 
-- **Programming and modelling:** Python; C/C++; machine-learning classification and regression; diffusion-model fine-tuning with LoRA; data analysis and experimental evaluation.
-- **Signal processing:** audio preprocessing; MFCC and time-frequency features; binaural feature fusion; EEG and EMG processing; spectral analysis and feature selection.
-- **Sensors, robotics and automation:** OpenEarable 2.0; UR3e; SICK 3D cameras; FANUC; PLC/HMI development; Siemens TIA Portal; GX Works2; servo-motor control.
+- **Programming and data analysis** — Python, C/C++, scikit-learn, classification, regression and experimental design
+- **Signal processing** — acoustic features, time-frequency analysis, EEG and EMG processing, sensor fusion
+- **Automation** — Siemens TIA Portal, PLC ladder logic, HMI development, SICK machine vision, UR3e, FANUC, Mitsubishi GX Works2 and servo control
+- **Mechanical design** — SolidWorks, AutoCAD, Siemens NX, ANSYS and 3D printing
 
 ## Honors
 
-- President's Special Award · 2023
-- Scholarship for Outstanding Students · 2020, 2022
-- Second Prize, Metallographic Skills Competition of ZJNU · 2021
+- President’s Special Award, Zhejiang Normal University (2023)
+- Scholarship for Outstanding Students (2020 and 2022)
+- Second Prize, Metallographic Skills Competition, Zhejiang Normal University (2021)
 
 ## Languages
 
-- **Mandarin:** native
-- **English:** BEng and MSc completed in English
-- **Danish:** Danskuddannelse 3, Module 2
+Mandarin (native), English (both degrees taught in English) and Danish (Danskuddannelse 3, Module 2).
