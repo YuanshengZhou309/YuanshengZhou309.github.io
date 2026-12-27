@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 174" width="360" height="174">
+  <title>Three-gate navigation plan, schematic top view</title>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".75" fill="#adc1d2"/></pattern>
+    <g id="gate" stroke="#244153" stroke-width="1.7">
+      <path d="M0 -23V23" stroke-dasharray="2 3" stroke-width="1"/>
+      <rect x="-7" y="-35" width="14" height="15" rx="2" fill="#fdfcf7"/>
+      <rect x="-7" y="20" width="14" height="15" rx="2" fill="#fdfcf7"/>
+      <path d="M-5 -27H5M-5 27H5" stroke="#b96539" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="360" height="174" fill="#e3ebf2"/>
+  <rect width="360" height="174" fill="url(#dots)"/>
+  <rect x="99" y="13" width="226" height="148" rx="17" fill="#f8fbfc" fill-opacity=".72" stroke="#91aabc"/>
+  <path d="M99 81H65V146H99" stroke="#91aabc" fill="#d0dfeb"/>
+  <path d="M72 85V142M79 85V142M86 85V142M93 85V142" stroke="#b0c5d5"/>
+  <path d="M20 115H249C307 115 308 51 254 51H171C119 51 118 115 165 115" fill="none" stroke="#c8dce2" stroke-width="17"/>
+  <path d="M20 115H249C307 115 308 51 254 51H171C119 51 118 115 165 115" fill="none" stroke="#146765" stroke-width="2.6" stroke-dasharray="7 4"/>
+  <path d="M239 115l-11-6v12ZM255 51l11-6v12ZM136 82l-6-10h12Z" fill="#146765"/>
+  <use href="#gate" transform="translate(203 115)"/>
+  <use href="#gate" transform="translate(290 83) rotate(90)"/>
+  <use href="#gate" transform="translate(179 51)"/>
+  <g transform="translate(53 115)" stroke="#213f54" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="-24" y="-16" width="47" height="32" rx="6" fill="#7998af"/>
+    <path d="M-13 -21H10V-13H-13ZM-13 13H10V21H-13Z" fill="#233e52"/>
+    <rect x="-18" y="-10" width="12" height="20" rx="2" fill="#f5faf9"/>
+    <circle cx="7" cy="0" r="8" fill="#c6d6df"/>
+    <path d="M23 -10H28V10H23Z" fill="#cf7852"/>
+    <path d="M30 -8L47 -18M30 8L47 18" stroke="#b96539" stroke-width="1.3" stroke-dasharray="3 3"/>
+  </g>
+</svg>
