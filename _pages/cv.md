@@ -15,9 +15,7 @@ redirect_from:
 
 ## Education
 
-{% include education.md %}
-
-At DTU, I studied linear control, networked embedded systems and robot safety. My exchange at EPFL focused on biomedical signals and medical image processing. I graduated from Zhejiang Normal University with an average of 88/100, placing in the top three of my cohort.
+{% include education.md details=true %}
 
 ## Selected research and engineering projects
 
@@ -51,4 +49,6 @@ At DTU, I studied linear control, networked embedded systems and robot safety. M
 
 ## Languages
 
-Mandarin (native), English (both degrees taught in English) and Danish (Danskuddannelse 3, Module 2).
+- **Mandarin** — Native
+- **English** — IELTS 6.5. Both my BEng and MSc were taught in English.
+- **Danish** — Danskuddannelse 3, Module 2

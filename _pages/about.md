@@ -2,7 +2,7 @@
 permalink: /
 title: "Yuansheng Zhou"
 wide: true
-excerpt: "Yuansheng Zhou, MSc in Autonomous Systems at DTU. Projects in signal processing, machine learning and industrial automation in Denmark and Switzerland."
+excerpt: "Yuansheng Zhou, MSc in Autonomous Systems from DTU. Robotics, industrial automation and machine learning for wearable sensors."
 redirect_from:
   - /about/
   - /about.html
@@ -15,8 +15,8 @@ redirect_from:
     <p class="degree">MSc in Autonomous Systems, DTU <span>·</span> <span class="place">{{ site.author.location }}</span></p>
   </div>
   <div class="bio">
-    <p>I work on signal processing, machine learning and industrial automation. For my master’s thesis at the Technical University of Denmark, I used tiny microphones inside earbuds to identify people as they listened to music.</p>
-    <p>I also worked on a robotic inspection station for pharmaceutical cartridges and helped a mobile robot navigate a three-gate course at DTU RoboCup.</p>
+    <p>I build and test robots, and I use machine learning to analyze signals from wearable sensors. For my master’s thesis at the Technical University of Denmark, I trained a model to identify people from recordings made inside their earbuds as they listened to music.</p>
+    <p>In a project with NNE, I programmed a controller to coordinate a robot and a camera as they inspected pharmaceutical cartridges. At DTU RoboCup, I designed and 3D-printed wider wheels to help our robot grip a slippery track.</p>
     <div class="actions">
       <a class="primary" href="{{ '/files/yuansheng-zhou-cv.pdf' | relative_url }}" download>Download CV <span>PDF</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M8 1v9M4.5 6.5 8 10l3.5-3.5M2 11v3h12v-3"/></svg></a>
       <a href="mailto:{{ site.author.email }}">Email</a>
